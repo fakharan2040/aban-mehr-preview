@@ -138,21 +138,32 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
   .hero-main{width:100%}
   .benefits{padding:8px 0 18px}
   .benefit-row{
-    display:flex!important;
-    flex-wrap:nowrap!important;
-    overflow-x:auto;
-    overscroll-behavior-x:contain;
-    gap:10px;
-    padding:12px 8px;
-    scrollbar-width:thin;
+    display:grid!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:4px!important;
+    overflow:visible!important;
+    padding:9px 4px!important;
   }
   .benefit{
-    flex:0 0 190px;
-    min-width:190px;
-    justify-content:flex-start;
-    padding:0 8px;
+    min-width:0!important;
+    width:100%;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    gap:4px!important;
+    padding:0 2px!important;
     border:0!important;
+    text-align:center;
   }
+  .benefit-icon{
+    width:26px!important;height:26px!important;
+    min-width:26px!important;border-radius:8px!important;
+    font-size:14px!important;
+  }
+  .benefit-icon svg{width:15px!important}
+  .benefit strong{font-size:8px!important;line-height:1.5!important;white-space:normal}
+  .benefit small{display:block;font-size:7px!important;line-height:1.4!important}
 }
 
 
