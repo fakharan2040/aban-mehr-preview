@@ -126,6 +126,35 @@ html body footer#about.footer .footer-links a,
 html body footer#about.footer .footer-bottom{color:#e1f5ef!important}
 html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
 
+
+/* Homepage layout: full-width hero, benefits directly underneath */
+.hero-grid{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+.hero-main{grid-column:1/-1;width:100%;min-width:0}
+.hero-side{display:none!important}
+.benefits{padding-top:14px}
+.benefit-row{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media(max-width:600px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)!important}
+  .hero-main{width:100%}
+  .benefits{padding:8px 0 18px}
+  .benefit-row{
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    overflow-x:auto;
+    overscroll-behavior-x:contain;
+    gap:10px;
+    padding:12px 8px;
+    scrollbar-width:thin;
+  }
+  .benefit{
+    flex:0 0 190px;
+    min-width:190px;
+    justify-content:flex-start;
+    padding:0 8px;
+    border:0!important;
+  }
+}
+
 </style>
 </head>
 <body>
