@@ -201,6 +201,21 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
 #offers .promo:after{border-color:#ffffff30;box-shadow:0 0 0 30px #ffffff12,0 0 0 60px #ffffff0a}
 #offers .promo:before{background:#ff9ab733}
 
+
+/* Real product photography in category cards */
+#categories .cat-art{overflow:visible!important;isolation:isolate}
+#categories .cat-circle{z-index:0;box-shadow:0 12px 28px #0756a51a}
+#categories .category-photo{
+ position:relative;z-index:2;width:178px;height:168px;max-width:none;
+ object-fit:contain;display:block;filter:drop-shadow(0 12px 10px #123c5424);
+ transform:scale(1.12);transform-origin:center;
+}
+#categories .cat:nth-child(5) .category-photo{border-radius:18px;object-fit:cover;width:178px;height:150px}
+@media(max-width:900px){#categories .category-photo{width:150px;height:140px}}
+@media(max-width:600px){
+ #categories .category-photo{width:128px;height:118px;transform:scale(1.08)}
+ #categories .cat:nth-child(5) .category-photo{width:128px;height:112px}
+}
 </style>
 </head>
 <body>
@@ -217,11 +232,11 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
 <div class="benefit"><span class="benefit-icon">♧</span><span><strong>ضمانت اصالت کالا</strong><small>خرید با اطمینان خاطر</small></span></div><div class="benefit"><span class="benefit-icon">▱</span><span><strong>ارسال به سراسر کشور</strong><small>تحویل سریع و مطمئن</small></span></div><div class="benefit"><span class="benefit-icon">◈</span><span><strong>مشاوره پیش از خرید</strong><small>انتخاب متناسب با نیاز شما</small></span></div><div class="benefit"><span class="benefit-icon">✓</span><span><strong>پشتیبانی پاسخ‌گو</strong><small>در کنار شما پس از خرید</small></span></div>
 </div></section>
 <section class="section" id="categories"><div class="container"><div class="section-head"><div><h2 class="section-title">دسته‌بندی محصولات</h2><div class="section-sub">آنچه برای آب سالم‌تر نیاز دارید</div></div><a class="more" href="#products">همه دسته‌ها ←</a></div><div class="categories">
-<a class="cat" href="#products"><div class="cat-art"><span class="cat-circle"></span><svg viewBox="0 0 150 150"><rect x="38" y="20" width="74" height="112" rx="14" fill="#fdfefe" stroke="#9bbdce" stroke-width="3"/><rect x="47" y="30" width="56" height="36" rx="6" fill="#e5f4fa"/><path d="M55 48h40" stroke="#0a78b8" stroke-width="3"/><rect x="48" y="77" width="54" height="43" rx="5" fill="#dceaf0"/><path d="M58 91h34M58 101h34" stroke="#86a9bc" stroke-width="3"/><path d="M75 5c-7 11-11 17-11 24a11 11 0 0 0 22 0C86 22 82 16 75 5Z" fill="#0b91c4"/></svg></div><strong>دستگاه تصفیه آب</strong><small>سیستم‌های خانگی</small></a>
-<a class="cat" href="#filters"><div class="cat-art"><span class="cat-circle"></span><svg viewBox="0 0 150 150"><rect x="25" y="30" width="32" height="94" rx="9" fill="#fff" stroke="#8daebe" stroke-width="3"/><rect x="64" y="22" width="32" height="102" rx="9" fill="#fff" stroke="#8daebe" stroke-width="3"/><rect x="103" y="30" width="25" height="94" rx="8" fill="#fff" stroke="#8daebe" stroke-width="3"/><path d="M27 43h28M66 36h28M105 43h21" stroke="#078ca8" stroke-width="8"/><path d="M41 56v52M80 50v60M115 56v52" stroke="#d7e4ea" stroke-width="3"/></svg></div><strong>فیلترها و کارتریج‌ها</strong><small>انواع فیلتر مصرفی</small></a>
-<a class="cat" href="#parts"><div class="cat-art"><span class="cat-circle"></span><svg viewBox="0 0 150 150"><path d="M36 35h78v78H36z" rx="10" fill="#fdfefe" stroke="#9bb6c7" stroke-width="3"/><path d="M36 56h78M36 92h78" stroke="#078ca8" stroke-width="5"/><circle cx="75" cy="74" r="13" fill="#dff2f2" stroke="#26965d" stroke-width="4"/><path d="M75 22v13M75 113v15M24 74h12M114 74h12" stroke="#7899ad" stroke-width="7" stroke-linecap="round"/></svg></div><strong>قطعات و لوازم جانبی</strong><small>اتصالات و تجهیزات</small></a>
-<a class="cat" href="#products"><div class="cat-art"><span class="cat-circle"></span><svg viewBox="0 0 150 150"><path d="M35 44h80v67H35z" fill="#fff" stroke="#91afc0" stroke-width="3"/><path d="M45 55h60v45H45z" fill="#e7f3f8"/><path d="M55 65h40M55 77h30M55 89h22" stroke="#078ca8" stroke-width="4" stroke-linecap="round"/><path d="M75 15c-8 12-13 20-13 27a13 13 0 0 0 26 0c0-7-5-15-13-27Z" fill="#26965d"/></svg></div><strong>تجهیزات جانبی</strong><small>ملزومات نصب و نگهداری</small></a>
-<a class="cat" href="#services"><div class="cat-art"><span class="cat-circle"></span><svg viewBox="0 0 150 150"><path d="M87 25a31 31 0 0 0-39 39l-25 25a12 12 0 0 0 17 17l25-25a31 31 0 0 0 39-39L86 60 70 44Z" fill="#fff" stroke="#789db2" stroke-width="4" stroke-linejoin="round"/><path d="m88 25 14 14-16 16-14-14" fill="#dff0f5"/></svg></div><strong>خدمات و سرویس</strong><small>نصب و تعمیر تخصصی</small></a>
+<a class="cat" href="#products"><div class="cat-art"><span class="cat-circle"></span><img class="category-photo" src="https://image.made-in-china.com/2f0j00QyDimPUoZjzb/Undersink-RO-Water-Purification-System-with-Faucet-and-Tank.webp" alt="دستگاه تصفیه آب خانگی" loading="lazy" referrerpolicy="no-referrer"></div><strong>دستگاه تصفیه آب</strong><small>سیستم‌های خانگی</small></a>
+<a class="cat" href="#filters"><div class="cat-art"><span class="cat-circle"></span><img class="category-photo" src="https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/wWoAAOSw9UVj~Bn~/%24_12.JPG?set_id=880000500F" alt="فیلترها و کارتریج‌های تصفیه آب" loading="lazy" referrerpolicy="no-referrer"></div><strong>فیلترها و کارتریج‌ها</strong><small>انواع فیلتر مصرفی</small></a>
+<a class="cat" href="#parts"><div class="cat-art"><span class="cat-circle"></span><img class="category-photo" src="https://productimages.hepsiburada.net/s/555/1500/110000617412149.jpg" alt="قطعات و اتصالات دستگاه تصفیه آب" loading="lazy" referrerpolicy="no-referrer"></div><strong>قطعات و لوازم جانبی</strong><small>اتصالات و تجهیزات</small></a>
+<a class="cat" href="#products"><div class="cat-art"><span class="cat-circle"></span><img class="category-photo" src="https://m.media-amazon.com/images/I/71W7vOztYeL.jpg" alt="تجهیزات جانبی دستگاه تصفیه آب" loading="lazy" referrerpolicy="no-referrer"></div><strong>تجهیزات جانبی</strong><small>ملزومات نصب و نگهداری</small></a>
+<a class="cat" href="#services"><div class="cat-art"><span class="cat-circle"></span><img class="category-photo" src="https://fikarnot.co/RO%20AMC%20Service%20in%20Jaipur.webp" alt="سرویس و تعمیر دستگاه تصفیه آب" loading="lazy" referrerpolicy="no-referrer"></div><strong>خدمات و سرویس</strong><small>نصب و تعمیر تخصصی</small></a>
 </div></div></section>
 <section class="section" id="offers"><div class="container"><div class="promo"><div><h2>پیشنهادهای شگفت‌انگیز آبان‌مهر</h2><p>فرصتی برای خرید هوشمندانه‌تر؛ تخفیف‌های ویژه را از دست ندهید.</p></div><div class="timer"><div class="timebox">۰۸<small>ساعت</small></div><div class="timebox">۲۴<small>دقیقه</small></div><div class="timebox">۳۶<small>ثانیه</small></div></div></div></div></section>
 <section class="section" id="products"><div class="container"><div class="section-head"><div><h2 class="section-title">منتخب آبان‌مهر</h2><div class="section-sub">محصولاتی برای شروع یک انتخاب مطمئن</div></div><a class="more" href="#">مشاهده همه محصولات ←</a></div><div class="products">
