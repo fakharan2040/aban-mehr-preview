@@ -262,13 +262,19 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
   }
 }
 
-/* Center the two category cards on the second row on mobile */
+/* Center the two category cards symmetrically on the second row on mobile */
 @media(max-width:600px){
   #categories .categories{
+    display:grid!important;
     grid-template-columns:repeat(6,minmax(0,1fr))!important;
+    column-gap:6px!important;
+    row-gap:14px!important;
   }
-  #categories .cat:nth-child(4){grid-column:2 / span 2!important}
-  #categories .cat:nth-child(5){grid-column:4 / span 2!important}
+  #categories .categories > .cat:nth-child(1){grid-column:1 / span 2!important;grid-row:1!important}
+  #categories .categories > .cat:nth-child(2){grid-column:3 / span 2!important;grid-row:1!important}
+  #categories .categories > .cat:nth-child(3){grid-column:5 / span 2!important;grid-row:1!important}
+  #categories .categories > .cat:nth-child(4){grid-column:2 / span 2!important;grid-row:2!important}
+  #categories .categories > .cat:nth-child(5){grid-column:4 / span 2!important;grid-row:2!important}
 }
 
 </style>
