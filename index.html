@@ -170,6 +170,37 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
   #categories .cat-art svg{transform:scale(1.10)}
 }
 
+
+
+/* Category artwork: keep product illustrations visibly outside circular backdrops */
+#categories .cat-art{overflow:visible!important}
+#categories .cat-circle{z-index:0}
+#categories .cat-art svg{
+  position:relative;
+  z-index:2;
+  overflow:visible!important;
+  transform:scale(1.18);
+  transform-origin:center;
+}
+@media(max-width:600px){
+  #categories .cat-art svg{transform:scale(1.10)}
+}
+
+/* Special offers: vivid magenta-red identity */
+#offers .promo{
+  background:linear-gradient(112deg,#a50045 0%,#d4145a 55%,#ed315f 100%)!important;
+  color:#fff;
+}
+#offers .promo h2{color:#fff}
+#offers .promo p{color:#ffe5ed}
+#offers .promo .timebox{
+  background:#ffffff26;
+  border:1px solid #ffffff35;
+  color:#fff;
+}
+#offers .promo:after{border-color:#ffffff30;box-shadow:0 0 0 30px #ffffff12,0 0 0 60px #ffffff0a}
+#offers .promo:before{background:#ff9ab733}
+
 </style>
 </head>
 <body>
