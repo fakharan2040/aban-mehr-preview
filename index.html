@@ -261,6 +261,16 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
     left:calc(50% - 7px)!important;
   }
 }
+
+/* Center the two category cards on the second row on mobile */
+@media(max-width:600px){
+  #categories .categories{
+    grid-template-columns:repeat(6,minmax(0,1fr))!important;
+  }
+  #categories .cat:nth-child(4){grid-column:2 / span 2!important}
+  #categories .cat:nth-child(5){grid-column:4 / span 2!important}
+}
+
 </style>
 </head>
 <body>
