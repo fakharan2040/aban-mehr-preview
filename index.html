@@ -405,6 +405,49 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
   .offer-products .product .price strong { font-size: 12px; }
 }
 
+
+/* Amazing offers: single horizontal, scrollable product rail + DigiKala-like title typography */
+.offer-products{
+  display:flex;
+  flex-wrap:nowrap;
+  gap:14px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  direction:rtl;
+  padding:4px 2px 16px;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+  scrollbar-color:#c45a9a #f7d9eb;
+}
+.offer-products>.product{
+  flex:0 0 calc((100% - 70px)/6);
+  min-width:0;
+  scroll-snap-align:start;
+}
+.offer-products>.product h3{
+  font-family:IRANYekanX,IRANYekan,Yekan,Tahoma,Vazirmatn,sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:1.9;
+  letter-spacing:0;
+  color:#3f4650;
+  min-height:50px;
+  margin:12px 0 7px;
+}
+.offer-products>.product .price strong{font-weight:700}
+.offer-products::-webkit-scrollbar{height:7px}
+.offer-products::-webkit-scrollbar-track{background:#f7d9eb;border-radius:20px}
+.offer-products::-webkit-scrollbar-thumb{background:#c45a9a;border-radius:20px}
+@media(max-width:900px){
+ .offer-products>.product{flex-basis:calc((100% - 28px)/3);min-width:190px}
+}
+@media(max-width:600px){
+ .offer-products{gap:10px;padding-bottom:13px}
+ .offer-products>.product{flex-basis:72%;min-width:0}
+ .offer-products>.product h3{font-size:12px;min-height:44px}
+}
+
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Estedad:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
