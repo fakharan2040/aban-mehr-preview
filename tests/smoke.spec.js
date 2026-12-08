@@ -45,7 +45,7 @@ test('product cards open details; favorites and cart work', async ({ page }) => 
   await page.locator('[name="phone"]').fill('09120000000');
   await page.locator('[name="city"]').fill('قم');
   await page.locator('[name="address"]').fill('نشانی آزمایشی');
-  await page.locator('[data-demo-form="checkout"] button[type="submit"]').click();
+  await page.locator('[data-demo-form="checkout"] button.btn').click();
   await expect(page).toHaveURL(/orders\.html$/);
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('aban_demo_orders') || '[]').length)).toBe(1);
 });
