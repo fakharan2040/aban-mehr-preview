@@ -1,0 +1,35 @@
+/* Shared Aban-Mehr site shell: one consistent header and footer on every public page */
+.site-shell-header{position:sticky!important;top:0!important;z-index:100!important;background:#fff!important;box-shadow:0 5px 22px rgba(7,61,112,.10)!important;border-bottom:1px solid #e8eff4!important;font-family:Vazirmatn,Tahoma,sans-serif!important}
+.site-shell-head-inner{width:min(1200px,calc(100% - 32px));min-height:78px;margin:auto;display:flex;align-items:center;gap:22px}
+.site-shell-brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;color:#0756a5!important;text-decoration:none!important}
+.site-shell-mark{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#0877c7,#064b91);box-shadow:0 7px 17px rgba(7,86,165,.23);color:#fff;font-size:23px;font-weight:900}
+.site-shell-brand-copy{display:flex;flex-direction:column;line-height:1.35}
+.site-shell-brand-name{font-size:21px;font-weight:900;color:#0756a5}
+.site-shell-brand-tag{font-size:10px;color:#7a8a9b}
+.site-shell-nav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.5vw,22px);flex:1;min-width:0}
+.site-shell-nav a{font:600 12px Vazirmatn,Tahoma,sans-serif!important;color:#425b70!important;text-decoration:none!important;white-space:nowrap;padding:9px 2px;border-bottom:2px solid transparent;transition:.2s}
+.site-shell-nav a:hover,.site-shell-nav a[aria-current=page]{color:#0756a5!important;border-color:#16a2b3}
+.site-shell-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.site-shell-action{display:grid;place-items:center;min-width:39px;height:39px;padding:0 10px;border:1px solid #e4edf3;border-radius:12px;background:#fff;color:#0756a5!important;text-decoration:none!important;font:700 12px Vazirmatn,Tahoma,sans-serif!important;transition:.2s}
+.site-shell-action:hover{background:#f0f8fc;border-color:#b9d9e8;transform:translateY(-1px)}
+.site-shell-toggle{display:none;width:40px;height:40px;border:1px solid #dce9f0;border-radius:12px;background:#f5fafc;color:#0756a5;font-size:21px;cursor:pointer}
+.site-shell-mobile-menu{display:none}
+.site-shell-footer{margin-top:48px;background:linear-gradient(135deg,#073d50,#075c62 58%,#08766e);color:#eaf8f5;font-family:Vazirmatn,Tahoma,sans-serif}
+.site-shell-footer-inner{width:min(1200px,calc(100% - 32px));margin:auto;padding:38px 0 16px}
+.site-shell-footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.15fr;gap:28px}
+.site-shell-footer .site-shell-brand-name{color:#fff}
+.site-shell-footer .site-shell-brand-tag{color:#c3e1dd}
+.site-shell-footer p{font-size:12px;line-height:2.1;color:#d4e9e5;margin:14px 0 0}
+.site-shell-footer h2,.site-shell-footer h3{font-size:14px;color:#fff;margin:3px 0 15px}
+.site-shell-footer-links{display:grid;gap:10px}
+.site-shell-footer-links a,.site-shell-footer-links span{font-size:12px;color:#d9eeea;text-decoration:none}
+.site-shell-footer-links a:hover{color:#fff;text-decoration:underline}
+.site-shell-footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:28px;padding-top:14px;display:flex;justify-content:space-between;gap:14px;color:#c5e1dc;font-size:11px}
+@media(max-width:900px){.site-shell-head-inner{gap:12px}.site-shell-nav{gap:10px}.site-shell-nav a{font-size:11px!important}.site-shell-actions .site-shell-action-label{display:none}.site-shell-footer-grid{grid-template-columns:1.3fr 1fr 1fr}}
+@media(max-width:700px){.site-shell-head-inner{min-height:66px;gap:9px}.site-shell-brand{gap:8px}.site-shell-mark{width:39px;height:39px;border-radius:12px}.site-shell-brand-name{font-size:18px}.site-shell-brand-tag{font-size:9px}.site-shell-nav{display:none}.site-shell-toggle{display:grid;place-items:center;order:3;margin-right:auto}.site-shell-actions{gap:5px}.site-shell-action{min-width:35px;height:36px;padding:0 8px;font-size:11px!important}.site-shell-mobile-menu{display:none;background:#fff;border-top:1px solid #edf2f5;padding:8px 16px 14px;box-shadow:0 12px 18px rgba(7,61,112,.08)}
+.site-shell-mobile-menu.is-open{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.site-shell-mobile-menu a{padding:10px;border-radius:9px;background:#f5f9fc;color:#34546a;text-decoration:none;font:600 12px Vazirmatn,Tahoma,sans-serif}
+.site-shell-mobile-menu a[aria-current=page]{background:#e8f5f8;color:#0756a5}
+.site-shell-footer{margin-top:32px}.site-shell-footer-inner{padding-top:28px}.site-shell-footer-grid{grid-template-columns:1fr 1fr;gap:24px 16px}.site-shell-footer-grid>div:first-child{grid-column:1/-1}.site-shell-footer-bottom{flex-direction:column;gap:6px}
+}
+@media(max-width:380px){.site-shell-brand-tag{display:none}.site-shell-actions{gap:4px}.site-shell-action{min-width:32px;padding:0 6px}}
