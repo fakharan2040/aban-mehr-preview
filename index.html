@@ -321,7 +321,23 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
 #offers .offer-panel .promo::after{
   content:none!important;
   display:none!important;
-}</style>
+}
+/* نمایش تمام کالاهای پیشنهاد شگفت‌انگیز در یک ردیف */
+.offer-products{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:600px){
+  .offer-products{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .offer-products .product{padding:7px;border-radius:11px;min-width:0}
+  .offer-products .product-image{height:105px;border-radius:9px}
+  .offer-products .product-image svg{width:85px;height:95px}
+  .offer-products .product h3{font-size:10px;line-height:1.6;margin:8px 0 5px}
+  .offer-products .rating{font-size:8px}
+  .offer-products .rating span{display:none}
+  .offer-products .price{margin-top:8px;gap:3px}
+  .offer-products .price strong{font-size:9px}
+  .offer-products .price del{font-size:8px}
+  .offer-products .add{width:25px;height:25px;flex-shrink:0}
+}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="container topinner"><div class="toplinks"><span>☎ پشتیبانی و مشاوره: ۰۲۵-xxxxxxx</span><span>✦ همراه مطمئن شما در مسیر آب سالم</span></div><div>ارسال به سراسر ایران</div></div></div>
