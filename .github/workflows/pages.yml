@@ -27,7 +27,7 @@ jobs:
       - name: Install browser test runner
         run: npm install --no-save @playwright/test
       - name: Install Chromium
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install chromium
       - name: Run browser smoke tests
         run: npx playwright test
 
