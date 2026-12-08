@@ -338,27 +338,24 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
   .offer-products .add{width:25px;height:25px;flex-shrink:0}
 }
 
-/* نمایش تمام پیشنهادهای شگفت‌انگیز در یک ردیف */
+/* نمایش همه پیشنهادهای شگفت‌انگیز در یک ردیف افقی با اسکرول */
 .offer-products{
   display:grid;
-  grid-template-columns:repeat(6,minmax(0,1fr));
+  grid-auto-flow:column;
+  grid-auto-columns:190px;
+  grid-template-columns:none;
   gap:14px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  padding:0 0 12px;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
 }
+.offer-products .product{min-width:0;scroll-snap-align:start}
 @media(max-width:600px){
-  .offer-products{
-    grid-template-columns:none;
-    grid-auto-flow:column;
-    grid-auto-columns:minmax(145px, 1fr);
-    gap:10px;
-    overflow-x:auto;
-    overflow-y:hidden;
-    padding:0 0 10px;
-    scroll-snap-type:x mandatory;
-    -webkit-overflow-scrolling:touch;
-  }
-  .offer-products .product{min-width:0;scroll-snap-align:start}
+  .offer-products{grid-auto-columns:145px;gap:10px}
 }
-
 </style>
 </head>
 <body>
