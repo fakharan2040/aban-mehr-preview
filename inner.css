@@ -23,3 +23,8 @@
 
 /* Keep order status filters in one horizontal scroll row */
 .order-status-filters{display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;white-space:nowrap;gap:8px;padding:4px 2px 12px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.order-status-filters .btn{flex:0 0 auto;white-space:nowrap}
+
+/* Swipeable order status pills without a visible scrollbar */
+.order-status-filters{display:flex!important;flex-wrap:nowrap!important;gap:8px;max-width:100%;overflow-x:auto!important;overflow-y:hidden;white-space:nowrap;scrollbar-width:none!important;-ms-overflow-style:none;overscroll-behavior-x:contain;touch-action:pan-x;-webkit-overflow-scrolling:touch;padding:4px 2px;margin:18px 0 22px}
+.order-status-filters::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
+.order-status-filters .btn{display:inline-flex;flex:0 0 auto;white-space:nowrap}
