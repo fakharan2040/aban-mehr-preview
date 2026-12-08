@@ -337,6 +337,28 @@ html body footer#about.footer .footer-bottom{border-color:#ffffff45!important}
   .offer-products .price del{font-size:8px}
   .offer-products .add{width:25px;height:25px;flex-shrink:0}
 }
+
+/* نمایش تمام پیشنهادهای شگفت‌انگیز در یک ردیف */
+.offer-products{
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:14px;
+}
+@media(max-width:600px){
+  .offer-products{
+    grid-template-columns:none;
+    grid-auto-flow:column;
+    grid-auto-columns:minmax(145px, 1fr);
+    gap:10px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    padding:0 0 10px;
+    scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;
+  }
+  .offer-products .product{min-width:0;scroll-snap-align:start}
+}
+
 </style>
 </head>
 <body>
