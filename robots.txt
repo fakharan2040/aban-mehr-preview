@@ -1,14 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /admin-reviews.html
-Disallow: /admin-service-requests.html
-Disallow: /account.html
-Disallow: /cart.html
-Disallow: /checkout.html
-Disallow: /login.html
-Disallow: /orders.html
-Disallow: /search.html
-Disallow: /service-tracking.html
-Disallow: /wishlist.html
 
+# صفحات خصوصی و کاربردی با meta robots=noindex کنترل می‌شوند تا خزنده بتواند دستور noindex را ببیند.
 Sitemap: https://fakharan2040.github.io/aban-mehr-preview/sitemap.xml
