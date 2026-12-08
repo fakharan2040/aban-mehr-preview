@@ -28,3 +28,14 @@
 .order-status-filters{display:flex!important;flex-wrap:nowrap!important;gap:8px;max-width:100%;overflow-x:auto!important;overflow-y:hidden;white-space:nowrap;scrollbar-width:none!important;-ms-overflow-style:none;overscroll-behavior-x:contain;touch-action:pan-x;-webkit-overflow-scrolling:touch;padding:4px 2px;margin:18px 0 22px}
 .order-status-filters::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
 .order-status-filters .btn{display:inline-flex;flex:0 0 auto;white-space:nowrap}
+
+
+/* Product-page toggleable favorite heart */
+.product-hero{position:relative}
+.product-favorite{position:absolute;top:14px;left:14px;z-index:2;width:46px;height:46px;border:1px solid #e3eaf0;border-radius:50%;background:#fff;color:#d62839;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px #17324a18;transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.product-favorite:hover{transform:translateY(-2px);background:#fff7f8;border-color:#f0b8c0}
+.favorite-heart{font-family:Arial,sans-serif;font-size:31px;line-height:1;font-weight:700;color:#d62839}
+.product-favorite.is-favorite{background:#fff0f2;border-color:#f2c0c7}
+.product-favorite .favorite-tooltip{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%) translateY(-3px);padding:7px 10px;border-radius:8px;background:#24364a;color:#fff;font:500 11px Vazirmatn,Tahoma,sans-serif;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s ease,transform .15s ease}
+.product-favorite:hover .favorite-tooltip,.product-favorite:focus-visible .favorite-tooltip{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.product-favorite:focus-visible{outline:3px solid #8cc6ed;outline-offset:3px}
